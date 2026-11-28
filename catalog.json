@@ -42,14 +42,24 @@
       "name": "AI",
       "path": "services/AI.list",
       "status": "imported",
-      "note": "保留现有 AI 服务键，含共享登录、验证码和 API 主机；按域名分流会影响该主机全部业务"
+      "note": "保留现有 AI 服务键，含共享登录、验证码和 API 主机；按域名分流会影响该主机全部业务",
+      "parts": [
+        {
+          "id": "Core",
+          "name": "其他 AI 及 Google AI Studio、Gemini API 和 DevTools AI",
+          "path": "parts/AI/Core.list"
+        }
+      ],
+      "includes": [
+        "Antigravity"
+      ]
     },
     {
       "id": "Antigravity",
-      "name": "Google Antigravity / Gemini Code Assist",
+      "name": "Google Antigravity / Gemini Code Assist / Gemini Notebook",
       "path": "services/Antigravity.list",
       "status": "imported",
-      "note": "独立出口；Google 通用父域仍归 Google 服务，Antigravity 专用子域按更具体规则优先"
+      "note": "香港出口受限的 Google 业务使用独立出口，产品子域优先匹配"
     },
     {
       "id": "Abema",

@@ -12,8 +12,8 @@
 | `9Now` | 9 now | imported | [services/9Now.list](../services/9Now.list) | 15 |
 | `ABCIView` | ABC iView | imported | [services/ABCIView.list](../services/ABCIView.list) | 2 |
 | `AETV` | A&E TV | imported | [services/AETV.list](../services/AETV.list) | 2 |
-| `AI` | AI | imported | [services/AI.list](../services/AI.list) | 98 |
-| `Antigravity` | Google Antigravity / Gemini Code Assist | imported | [services/Antigravity.list](../services/Antigravity.list) | 19 |
+| `AI` | AI | imported | [services/AI.list](../services/AI.list) | 128 |
+| `Antigravity` | Google Antigravity / Gemini Code Assist / Gemini Notebook | imported | [services/Antigravity.list](../services/Antigravity.list) | 23 |
 | `Abema` | Abema | imported | [services/Abema.list](../services/Abema.list) | 12 |
 | `AcornTV` | Acorn TV (US/AU) | imported | [services/AcornTV.list](../services/AcornTV.list) | 3 |
 | `AfreecaTV` | Afreeca TV | imported | [services/AfreecaTV.list](../services/AfreecaTV.list) | 1 |
@@ -37,7 +37,7 @@
 | `DMM` | DMM | imported | [services/DMM.list](../services/DMM.list) | 6 |
 | `Dcard` | Dcard | imported | [services/Dcard.list](../services/Dcard.list) | 1 |
 | `DirecTV` | DirecTV | imported | [services/DirecTV.list](../services/DirecTV.list) | 2 |
-| `DiscoveryPlus` | Discovery+ (US/EU) | imported | [services/DiscoveryPlus.list](../services/DiscoveryPlus.list) | 7 |
+| `DiscoveryPlus` | Discovery+ (US/EU) | imported | [services/DiscoveryPlus.list](../services/DiscoveryPlus.list) | 5 |
 | `Disney` | Disney | imported | [services/Disney.list](../services/Disney.list) | 12 |
 | `Docplay` | Docplay | imported | [services/Docplay.list](../services/Docplay.list) | 5 |
 | `ESPN` | ESPN+ | imported | [services/ESPN.list](../services/ESPN.list) | 10 |
@@ -52,7 +52,7 @@
 | `FujiTV` | Fuji TV | imported | [services/FujiTV.list](../services/FujiTV.list) | 2 |
 | `Funimation` | Funimation (US/EU) | legacy | [legacy/Funimation.list](../legacy/Funimation.list) | 2 |
 | `GYAO` | GYAO! | legacy | [legacy/GYAO.list](../legacy/GYAO.list) | 1 |
-| `Google` | Google | imported | [services/Google.list](../services/Google.list) | 225 |
+| `Google` | Google | imported | [services/Google.list](../services/Google.list) | 223 |
 | `HBOGOAsia` | HBO GO Asia | imported | [services/HBOGOAsia.list](../services/HBOGOAsia.list) | 17 |
 | `HBOMax` | HBO Max (HK/TW/SG/US/EU) | imported | [services/HBOMax.list](../services/HBOMax.list) | 7 |
 | `HKDTMB` | HKDTMB | imported | [services/HKDTMB.list](../services/HKDTMB.list) | 1 |
@@ -79,7 +79,7 @@
 | `MusicJP` | music.jp | imported | [services/MusicJP.list](../services/MusicJP.list) | 2 |
 | `MyTVSuper` | MyTVSuper | imported | [services/MyTVSuper.list](../services/MyTVSuper.list) | 4 |
 | `MyVideo` | MyVideo | imported | [services/MyVideo.list](../services/MyVideo.list) | 2 |
-| `NBA` | NBA TV | imported | [services/NBA.list](../services/NBA.list) | 12 |
+| `NBA` | NBA TV | imported | [services/NBA.list](../services/NBA.list) | 11 |
 | `NBC` | NBC TV | imported | [services/NBC.list](../services/NBC.list) | 2 |
 | `NFL` | NFL+ | imported | [services/NFL.list](../services/NFL.list) | 1 |
 | `Netflix` | Netflix | imported | [services/Netflix.list](../services/Netflix.list) | 7 |
